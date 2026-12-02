@@ -179,7 +179,7 @@ img{max-width:100%;display:block;height:auto}
                       </b:if>
                     </h2>
                     <div class='post-meta'>
-                      <span><data:post.author.name/></span><span>·</span>
+                      <span>هيئة التحرير</span><span>·</span>
                       <span><data:post.timestamp/></span>
                       <b:if cond='data:post.numberOfComments &gt; 0'>
                         <span>·</span><span><data:post.numberOfComments/> تعليق</span>
