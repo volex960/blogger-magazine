@@ -17,9 +17,11 @@ body{font-family:var(--font);background:var(--paper);color:var(--ink);line-heigh
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block;height:auto}
 .wrap{width:min(1180px,92vw);margin-inline:auto}
+.widget-content .wrap,#sidebar .wrap,.sidebar .wrap{width:auto;max-width:100%;margin:0;padding:0}
+html,body{overflow-x:hidden}
 /* header */
 .top{border-bottom:3px solid var(--ink);background:#fff}
-.top__in{display:flex;align-items:center;gap:24px;height:74px}
+.top__in{display:flex;align-items:center;gap:24px;min-height:74px;padding:10px 0}
 .logo,.logo a{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1;color:var(--ink)}
 .logo .description{display:block;font-family:var(--font);font-size:9.5px;letter-spacing:5px;color:var(--muted-2);font-weight:700;margin-top:3px}
 .nav{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
@@ -143,7 +145,7 @@ img{max-width:100%;display:block;height:auto}
       <b:section class='label-head' id='homeintro' maxwidgets='1' showaddelement='no'>
         <b:widget id='HTML1' locked='false' title='مجلة عربية مستقلة' type='HTML' version='2' visible='true'>
           <b:widget-settings>
-            <b:widget-setting name='content'>&lt;p&gt;تحليلات ومقالات عن التقنية والثقافة والاقتصاد في العالم العربي، بتحرير بشري ومراجعة حقائق قبل النشر.&lt;/p&gt;</b:widget-setting>
+            <b:widget-setting name='content'>&lt;p&gt;نماذج مقالات تجريبية لاستعراض قالب المجلة: الواجهة، صفحة المقال، التصنيفات، والبحث. المحتوى هنا للعرض فقط وليس مادة تحريرية حقيقية.&lt;/p&gt;</b:widget-setting>
           </b:widget-settings>
           <b:includable id='main'>
             <div class='wrap'><h2><data:title/></h2><div class='widget-content'><data:content/></div></div>
