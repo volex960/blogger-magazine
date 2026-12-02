@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/></title>
+  <b:skin><![CDATA[
+:root{
+  --ink:#15161a; --ink-2:#23252c; --red:#c8322b; --red-2:#a5241e;
+  --paper:#ffffff; --sand:#f6f3ee; --line:#e6e2da; --muted:#5f6470; --muted-2:#8b909b;
+  --font:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",system-ui,Arial,sans-serif;
+  --serif:"Noto Naskh Arabic","Times New Roman",serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block;height:auto}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+/* header */
+.top{border-bottom:3px solid var(--ink);background:#fff}
+.top__in{display:flex;align-items:center;gap:24px;height:74px}
+.logo,.logo a{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1;color:var(--ink)}
+.logo .description{display:block;font-family:var(--font);font-size:9.5px;letter-spacing:5px;color:var(--muted-2);font-weight:700;margin-top:3px}
+.nav{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.nav a,.nav .widget a{padding:8px 12px;font-size:14.5px;font-weight:700;color:var(--ink-2);display:inline-block}
+.nav a:hover{color:var(--red)}
+.nav ul{list-style:none;display:flex;gap:2px;flex-wrap:wrap}
+/* layout */
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;padding:26px 0 10px}
+.sec{margin-top:40px}
+.sec__head{display:flex;align-items:center;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+.sec__head h2{font-family:var(--serif);font-size:22px;letter-spacing:-.3px}
+.sec__head .line{flex:1;height:1px;background:var(--line)}
+.split{display:grid;grid-template-columns:1fr 320px;gap:34px;align-items:start;margin-top:34px}
+.side{display:grid;gap:20px}
+.widget{border:1px solid var(--line);border-radius:10px;padding:16px;background:#fff}
+.widget h2,.widget h3{font-size:14px;font-weight:800;margin-bottom:12px}
+.widget ul{list-style:none}
+.widget li{padding:6px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.widget li:last-child{border-bottom:0}
+.widget a:hover{color:var(--red)}
+/* posts */
+.post{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:22px}
+.post__body{padding:20px 22px}
+.post h1,.post h2.post-title,.post h3.post-title{font-family:var(--serif);font-size:clamp(22px,3vw,32px);line-height:1.32;letter-spacing:-.5px;margin-bottom:10px}
+.post h1 a:hover,.post h2 a:hover,.post h3 a:hover{color:var(--red)}
+.post .post-body{font-size:16.5px;color:#2a2d34;line-height:1.9}
+.post .post-body p{margin-bottom:14px}
+.post .post-body img{border-radius:8px;margin:14px 0}
+.post .post-body blockquote{border-inline-start:4px solid var(--red);padding:6px 18px;margin:20px 0;
+  font-family:var(--serif);font-size:20px;background:var(--sand);border-radius:0 8px 8px 0}
+.kicker,.post-cat{display:inline-block;background:var(--red);color:#fff;font-size:11.5px;font-weight:800;
+  padding:4px 10px;border-radius:3px;margin-bottom:10px}
+.byline,.post-meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}
+.post-footer{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.post-footer a{color:var(--red);font-weight:700}
+.label-head{background:var(--sand);border-radius:12px;padding:24px;margin-top:24px}
+.label-head h1,.label-head h2{font-family:var(--serif);font-size:28px}
+/* sidebar extras */
+.news{background:var(--ink);color:#fff;border:0}
+.news h2,.news h3{color:#fff}
+.news p{font-size:13px;color:rgba(255,255,255,.72)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags a{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:5px 9px;color:var(--muted)}
+.tags a:hover{border-color:var(--red);color:var(--red)}
+/* pager */
+.pager{display:flex;gap:10px;justify-content:center;margin:26px 0}
+.pager a,.pager span{font-size:13.5px;font-weight:800;border:1px solid var(--line);border-radius:6px;padding:9px 16px}
+.pager a:hover{border-color:var(--red);color:var(--red)}
+/* footer */
+.foot{background:var(--ink);color:rgba(255,255,255,.72);margin-top:48px;padding:40px 0 22px}
+.foot__grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
+.foot h2,.foot h3{color:#fff;font-size:13.5px;margin-bottom:10px}
+.foot a{display:block;font-size:13.5px;padding:3px 0}
+.foot a:hover{color:#fff}
+.foot ul{list-style:none}
+.foot__bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:14px;font-size:12px;text-align:center}
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot__grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .top__in{height:auto;padding:12px 0;flex-wrap:wrap;gap:10px}
+  .nav{margin-inline-start:0;width:100%}
+  .logo,.logo a{font-size:24px}
+  .foot__grid{grid-template-columns:1fr}
+  .post__body{padding:16px}
+}
+  ]]></b:skin>
+</head>
+<body>
+  <div class='wrap'>
+    <header class='top'>
+      <div class='top__in'>
+        <b:section class='logo' id='header' maxwidgets='1' showaddelement='no'>
+          <b:widget id='Header1' locked='true' title='مجلة مِرآة' type='Header' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='displayUrl'/>
+              <b:widget-setting name='displayHeight'>0</b:widget-setting>
+              <b:widget-setting name='sectionWidth'>-1</b:widget-setting>
+              <b:widget-setting name='useImage'>false</b:widget-setting>
+              <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
+              <b:widget-setting name='imagePlacement'>REPLACE</b:widget-setting>
+              <b:widget-setting name='displayWidth'>0</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <b:if cond='data:useImage'>
+                <a expr:href='data:blog.homepageUrl'><img expr:src='data:sourceUrl' expr:alt='data:title'/></a>
+              <b:else/>
+                <a expr:href='data:blog.homepageUrl' class='logo'><data:title/><span class='description'><data:description/></span></a>
+              </b:if>
+            </b:includable>
+          </b:widget>
+        </b:section>
+        <b:section class='nav' id='topnav' maxwidgets='1' showaddelement='no'>
+          <b:widget id='LinkList1' locked='false' title='الأقسام' type='LinkList' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='sorting'>NONE</b:widget-setting>
+              <b:widget-setting name='text-1'>الرئيسية</b:widget-setting>
+              <b:widget-setting name='link-1'>/</b:widget-setting>
+              <b:widget-setting name='text-2'>تقنية</b:widget-setting>
+              <b:widget-setting name='link-2'>/search/label/تقنية</b:widget-setting>
+              <b:widget-setting name='text-3'>ثقافة</b:widget-setting>
+              <b:widget-setting name='link-3'>/search/label/ثقافة</b:widget-setting>
+              <b:widget-setting name='text-4'>اقتصاد</b:widget-setting>
+              <b:widget-setting name='link-4'>/search/label/اقتصاد</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <ul>
+                <b:loop values='data:links' var='link'>
+                  <li><a expr:href='data:link.href'><data:link.name/></a></li>
+                </b:loop>
+              </ul>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+    </header>
+
+    <b:if cond='data:blog.pageType == &quot;index&quot;'>
+      <b:section class='label-head' id='homeintro' maxwidgets='1' showaddelement='no'>
+        <b:widget id='HTML1' locked='false' title='مجلة عربية مستقلة' type='HTML' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='content'>&lt;p&gt;تحليلات ومقالات عن التقنية والثقافة والاقتصاد في العالم العربي، بتحرير بشري ومراجعة حقائق قبل النشر.&lt;/p&gt;</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+            <div class='wrap'><h2><data:title/></h2><div class='widget-content'><data:content/></div></div>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </b:if>
+
+    <div class='split'>
+      <main class='main'>
+        <b:section id='main' showaddelement='no'>
+          <b:widget id='Blog1' locked='true' title='مقالات المدونة' type='Blog' version='2' visible='true'>
+            <b:includable id='main'>
+              <b:if cond='data:blog.pageType == &quot;index&quot;'>
+                <div class='sec__head'><h2>أحدث المقالات</h2><span class='line'></span></div>
+              </b:if>
+              <b:loop values='data:posts' var='post'>
+                <article class='post'>
+                  <b:if cond='data:post.featuredImage'>
+                    <a expr:href='data:post.url'><img expr:src='data:post.featuredImage' expr:alt='data:post.title' style='width:100%;max-height:340px;object-fit:cover'/></a>
+                  </b:if>
+                  <div class='post__body'>
+                    <b:if cond='data:post.labels'>
+                      <b:loop values='data:post.labels' var='label'>
+                        <a class='post-cat' expr:href='data:label.url'><data:label.name/></a>
+                      </b:loop>
+                    </b:if>
+                    <h2 class='post-title'>
+                      <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                        <data:post.title/>
+                      <b:else/>
+                        <a expr:href='data:post.url'><data:post.title/></a>
+                      </b:if>
+                    </h2>
+                    <div class='post-meta'>
+                      <span><data:post.author.name/></span><span>·</span>
+                      <span><data:post.timestamp/></span>
+                      <b:if cond='data:post.numberOfComments &gt; 0'>
+                        <span>·</span><span><data:post.numberOfComments/> تعليق</span>
+                      </b:if>
+                    </div>
+                    <div class='post-body'>
+                      <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                        <data:post.body/>
+                      <b:else/>
+                        <data:post.snippet/>
+                        <p><a expr:href='data:post.url' style='font-weight:800;color:#c8322b'>اقرأ المقال كاملًا ←</a></p>
+                      </b:if>
+                    </div>
+                    <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                      <div class='post-footer'>
+                        <b:if cond='data:post.labels'>
+                          الوسوم:
+                          <b:loop values='data:post.labels' var='label'>
+                            <a expr:href='data:label.url'><data:label.name/></a>
+                          </b:loop>
+                        </b:if>
+                      </div>
+                      <b:include data='post' name='comments'/>
+                    </b:if>
+                  </div>
+                </article>
+              </b:loop>
+              <div class='pager'>
+                <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>أحدث ←</a></b:if>
+                <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>→ أقدم</a></b:if>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </main>
+
+      <aside class='side'>
+        <b:section id='sidebar' showaddelement='yes'>
+          <b:widget id='HTML2' locked='false' title='النشرة الأسبوعية' type='HTML' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'>&lt;p&gt;أفضل ما نشرناه كل خميس، في رسالة واحدة. بلا إعلانات.&lt;/p&gt;</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='widget news'><h3><data:title/></h3><div class='widget-content'><data:content/></div></div>
+            </b:includable>
+          </b:widget>
+          <b:widget id='PopularPosts1' locked='false' title='الأكثر قراءة' type='PopularPosts' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='numItemsToShow'>5</b:widget-setting>
+              <b:widget-setting name='showThumbnails'>false</b:widget-setting>
+              <b:widget-setting name='showSnippets'>false</b:widget-setting>
+              <b:widget-setting name='timeRange'>ALL_TIME</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='widget'><h3><data:title/></h3>
+                <ul>
+                  <b:loop values='data:posts' var='post'>
+                    <li><a expr:href='data:post.href'><data:post.title/></a></li>
+                  </b:loop>
+                </ul>
+              </div>
+            </b:includable>
+          </b:widget>
+          <b:widget id='Label1' locked='false' title='الوسوم' type='Label' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+              <b:widget-setting name='display'>LIST</b:widget-setting>
+              <b:widget-setting name='selectedLabelsList'/>
+              <b:widget-setting name='showType'>ALL</b:widget-setting>
+              <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='widget'><h3><data:title/></h3>
+                <div class='tags'>
+                  <b:loop values='data:labels' var='label'>
+                    <a expr:href='data:label.url'><data:label.name/></a>
+                  </b:loop>
+                </div>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class='foot'>
+    <div class='wrap'>
+      <div class='foot__grid'>
+        <b:section id='footer1' showaddelement='yes'>
+          <b:widget id='HTML3' locked='false' title='عن المجلة' type='HTML' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'>&lt;p&gt;مجلة عربية مستقلة: تحليلات ومقالات عن التقنية والثقافة والاقتصاد، بلا ضجيج.&lt;/p&gt;</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div><h3><data:title/></h3><div class='widget-content'><data:content/></div></div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+        <b:section id='footer2' showaddelement='yes'>
+          <b:widget id='PageList1' locked='false' title='المجلة' type='PageList' version='2' visible='true'>
+            <b:includable id='main'>
+              <div><h3><data:title/></h3>
+                <ul>
+                  <b:loop values='data:links' var='link'>
+                    <li><a expr:href='data:link.href'><data:link.title/></a></li>
+                  </b:loop>
+                </ul>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+        <b:section id='footer3' showaddelement='yes'>
+          <b:widget id='BlogArchive1' locked='false' title='الأرشيف' type='BlogArchive' version='2' visible='true'>
+            <b:includable id='main'>
+              <div><h3><data:title/></h3>
+                <ul>
+                  <b:loop values='data:data' var='i'>
+                    <li><a expr:href='data:i.url'><data:i.name/></a> (<data:i.post-count/>)</li>
+                  </b:loop>
+                </ul>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+      <div class='foot__bottom'>
+        <data:blog.title/> © 2026 — قالب من VIZORA · ترخيص تجاري
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
