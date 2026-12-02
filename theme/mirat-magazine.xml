@@ -222,7 +222,7 @@ html,body{overflow-x:hidden}
         <b:section id='sidebar' showaddelement='yes'>
           <b:widget id='HTML2' locked='false' title='النشرة الأسبوعية' type='HTML' version='2' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'>&lt;p&gt;أفضل ما نشرناه كل خميس، في رسالة واحدة. بلا إعلانات.&lt;/p&gt;</b:widget-setting>
+              <b:widget-setting name='content'>&lt;p&gt;نموذج لعنصر النشرة في القالب. لا يوجد اشتراك فعلي في هذا العرض التجريبي.&lt;/p&gt;</b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
               <div class='widget news'><h3><data:title/></h3><div class='widget-content'><data:content/></div></div>
